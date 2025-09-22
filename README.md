@@ -16,19 +16,7 @@ Welcome to my GitHub profile! I enjoy exploring datasets, cleaning and analyzing
 
 ---
 
-## 📌 Featured Projects  
 
-### 🏦 [SQL Business Analytics](https://github.com/yourusername/sql-business-analytics)  
-SQL queries to analyze sales, customers, and KPIs. Includes joins, CTEs, and window functions.  
-
-### 📈 [Customer Segmentation (Python)](https://github.com/yourusername/customer-segmentation)  
-Cluster analysis using K-Means to group customers based on purchasing behavior.  
-
-### 📊 [Excel & Power BI Dashboards](https://github.com/yourusername/excel-powerbi-dashboards)  
-Interactive dashboards for sales and marketing analytics with Excel and Power BI.  
-
-### 🌍 [Exploratory Data Analysis (EDA)](https://github.com/yourusername/eda-projects)  
-Data cleaning, transformation, and visualization on open datasets (e.g., COVID-19, FIFA, World Bank).  
 
 ---
 
@@ -41,4 +29,4 @@ Data cleaning, transformation, and visualization on open datasets (e.g., COVID-1
 
 ---
 
-⭐️ *Feel free to explore my repositories and reach out if you'd like to collaborate!*  
+⭐️ *Feel free to explore my repositories !*  
